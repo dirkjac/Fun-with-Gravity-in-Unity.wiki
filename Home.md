@@ -10,7 +10,7 @@ Every object starts at a random position with a random mass and a random velocit
 
 The gravitation is calculated by Newton's Law of Gravity. F = G * (m1 * m2)/r^2
 
-G = gravitational constant https://en.wikipedia.org/wiki/Gravitational_constant
+G = Gravitational Constant https://en.wikipedia.org/wiki/Gravitational_constant
 
 
 **Camera movement:**
